@@ -1,70 +1,63 @@
-# Shri Renuka Engineering Works — Company Website
+<div align="center">
 
-A responsive corporate website created for **Shri Renuka Engineering Works**, showcasing the company's engineering services, manufacturing capabilities, infrastructure, career opportunities, and contact information.
+# Shri Renuka Engineering Works
 
-**Live Website:** https://shri-renuka-engineering.vercel.app/
+*Corporate website | Engineering services & manufacturing capabilities*
 
-## Project Overview
+![Project](https://img.shields.io/badge/Project-Documentation-F4A7B9?style=for-the-badge) ![Theme](https://img.shields.io/badge/Theme-Soft%20Pink%20%26%20Beige-F6E8DC?style=for-the-badge)
 
-The website gives Shri Renuka Engineering Works a professional digital presence with a clean, industrial visual identity. It organizes company information into accessible sections and is designed to work across desktop, tablet, and mobile screens.
+</div>
 
-## Features
+---
+
+## 🌸 Overview
+
+A responsive corporate website developed for **Shri Renuka Engineering Works**, showcasing engineering services, manufacturing capabilities, infrastructure, career opportunities, and contact information.
+
+**[Visit Live Website](https://shri-renuka-engineering.vercel.app/)**
+
+## ✨ Key Features
 
 - Responsive layouts for desktop, tablet, and mobile
-- Corporate landing page and company overview
+- Company overview, infrastructure, and achievements
 - Engineering services and manufacturing-capability showcase
-- Infrastructure and achievements sections
 - Leadership information
-- Careers section with an application form
+- Careers section with application form
 - Contact details and map integration
-- Sticky navigation and mobile navigation
-- Smooth scrolling and scroll-based animations
-- Semantic page structure and keyboard-friendly interactions
+- Sticky/mobile navigation, smooth scrolling, and scroll animations
 
-## Technology Stack
+## 🛠️ Tech Stack
 
-| Technology / Service | Purpose |
-| --- | --- |
-| HTML5 | Page structure and semantic markup |
-| CSS3 | Styling, responsive layouts, and animations |
-| JavaScript | Navigation and interactive behavior |
+| Technology | Purpose |
+|---|---|
+| HTML5 | Semantic page structure |
+| CSS3 | Styling and responsive layouts |
+| JavaScript | Interactive behavior |
 | Formspree | Career form submission |
 | Google Maps | Location integration |
 | Vercel | Deployment |
 
-## Run Locally
+## 🚀 Getting Started
 
-This is a static website and does not require a separate backend or database.
-
-1. Clone the repository:
+This static website does not require a separate backend or database.
 
 ```bash
 git clone https://github.com/renugc9922/Shri-Renuka-Engineering.git
 cd Shri-Renuka-Engineering
 ```
 
-2. Open `index.html` in a browser.
+Open `index.html` in a browser. VS Code Live Server can be used during development.
 
-3. For a smoother development workflow, open the project in VS Code and use the Live Server extension.
+## 🔮 Future Scope
 
-## Deployment
+Online quotation and inquiry workflow, expanded project portfolio, company news, SEO and analytics, and multi-language support.
 
-The website is deployed on Vercel:
+## 🏢 Company
 
-https://shri-renuka-engineering.vercel.app/
+**Shri Renuka Engineering Works** — Solapur, Maharashtra, India.
 
-## Future Enhancements
-
-- Online quotation and inquiry workflow
-- Expanded project portfolio and case studies
-- Company news or blog section
-- Search-engine optimization and analytics
-- Multi-language support
-
-## License and Ownership
-
-This website was developed for Shri Renuka Engineering Works. Company branding, content, and related assets remain the property of their respective owners.
+Company branding, content, and related assets remain the property of their respective owners.
 
 ---
 
-**Precision Engineering. Trusted Since 1995.**
+<div align="center">*Made with curiosity, creativity, and code.* 🌷</div>
